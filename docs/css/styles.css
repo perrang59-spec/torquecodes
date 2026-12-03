@@ -2869,6 +2869,45 @@ input[type="range"]::-moz-range-thumb {
   text-underline-offset: 3px;
 }
 
+/* ---------- New gear announcement ---------- */
+
+.new-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #0b1116;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+.new-notice {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  max-width: 78ch;
+  margin-top: 18px;
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 10px;
+  background: var(--panel);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--text-soft);
+}
+
+.new-notice a {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ---------- Digital guides callout ---------- */
 
 .guides-wrap {
