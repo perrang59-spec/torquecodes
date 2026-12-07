@@ -299,6 +299,8 @@
 
       '<div class="detail-block"><h3>' + TC.icon("info") + "What it means</h3><p>" + TC.escapeHTML(item.desc) + "</p></div>" +
 
+      (item.guide ? '<div class="detail-block"><h3>' + TC.icon("book") + "Full guide</h3><p><a class=\"related-link\" href=\"" + encodeURI(item.guide) + "\">Read the full " + TC.escapeHTML(item.code) + " diagnosis guide &rarr;</a></p></div>" : "") +
+
       '<div class="detail-grid">' +
       '<div class="detail-block"><h3>' + TC.icon("alert") + "Symptoms you may notice</h3>" + listHTML(item.symptoms) + "</div>" +
       '<div class="detail-block"><h3>' + TC.icon("search") + "Common causes</h3>" + listHTML(item.causes) + "</div>" +

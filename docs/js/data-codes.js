@@ -448,7 +448,8 @@ window.OBD_CODES = [
       'Repair the leak or failed component, clear codes and confirm trims return near zero.'
     ],
     related: ["P0174", "P0101", "P0300", "P0442"],
-    tip: 'Do not replace the oxygen sensor first. A lean code is the sensor reporting a real condition; replacing it hides the evidence.'
+    tip: 'Do not replace the oxygen sensor first. A lean code is the sensor reporting a real condition; replacing it hides the evidence.',
+    guide: "codes/p0171.html"
   },
   {
     code: "P0172",
