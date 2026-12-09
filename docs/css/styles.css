@@ -3457,3 +3457,109 @@ input[type="range"]::-moz-range-thumb {
   body { background: #fff; color: #000; }
   .code-card { break-inside: avoid; border-color: #ccc; }
 }
+
+/* ---------- DIY guide toolbox ---------- */
+
+.toolbox {
+  margin: 0 0 30px;
+  padding: 20px 22px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.toolbox h2 {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  letter-spacing: 0.01em;
+}
+
+.toolbox > p {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.55;
+  max-width: 70ch;
+}
+
+.toolbox ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 9px 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.toolbox li {
+  position: relative;
+  padding-left: 17px;
+  font-size: 0.87rem;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+.toolbox li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--accent-text);
+}
+
+.toolbox li a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.toolbox li a:hover {
+  color: var(--accent-text);
+}
+
+.toolbox .toolbox-note {
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line-soft);
+  font-size: 0.76rem;
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 78ch;
+}
+
+.toolbox .toolbox-note strong {
+  color: var(--text-soft);
+}
+
+/* ---------- Numbered and bulleted lists inside legal blocks ---------- */
+
+.legal-block .fix-steps li {
+  padding: 11px 12px 11px 43px;
+}
+
+.legal-block .fix-steps li::before {
+  content: counter(fix, decimal-leading-zero);
+  width: auto;
+  height: auto;
+  top: 11px;
+  border-radius: 0;
+  background: none;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--accent-text);
+}
+
+.legal-block .check-list li {
+  padding-left: 19px;
+}
+
+.legal-block .check-list li::before {
+  width: 5px;
+  height: 5px;
+  top: 0.62em;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
