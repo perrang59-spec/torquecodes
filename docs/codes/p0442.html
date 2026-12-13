@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-W3267GGH');</script>
+  <!-- End Google Tag Manager -->
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1344509312624965"
+     crossorigin="anonymous"></script>
+  <!-- End Google AdSense -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="p:domain_verify" content="5c6b4eb184046a6e4fab791e30e0c824">
+  <title>P0442 EVAP Small Leak: Causes, Tests &amp; Fixes | TorqueCode</title>
+  <meta name="description" content="P0442 means the EVAP system has a small fuel-vapour leak. How the monitor decides, why the fuel cap is not always the answer, and how to smoke-test without damaging the system.">
+  <link rel="canonical" href="https://torquecodes.com/codes/p0442.html">
+  <link rel="alternate" type="application/rss+xml" title="TorqueCode RSS feed" href="https://torquecodes.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="TorqueCode">
+  <meta property="og:locale" content="en_ZA">
+  <meta property="og:title" content="P0442 EVAP Small Leak: Causes, Tests &amp; Fixes | TorqueCode">
+  <meta property="og:description" content="P0442 means the EVAP system has a small fuel-vapour leak. How the monitor decides, why the fuel cap is not always the answer, and how to smoke-test without damaging the system.">
+  <meta property="og:url" content="https://torquecodes.com/codes/p0442.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="P0442 EVAP Small Leak: Causes, Tests &amp; Fixes | TorqueCode">
+  <meta name="twitter:description" content="A pinhole leak in the fuel-vapour system: how P0442 is set, the test order that finds it, and why the EVAP monitor is fussy about fuel level.">
+  <meta name="theme-color" content="#0a0e13">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/styles.css?v=gearcare20261203">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"Organization","@id":"https://torquecodes.com/#organization","name":"TorqueCode","url":"https://torquecodes.com/","logo":"https://torquecodes.com/favicon.svg"},
+    {"@type":"WebSite","@id":"https://torquecodes.com/#website","url":"https://torquecodes.com/","name":"TorqueCode","publisher":{"@id":"https://torquecodes.com/#organization"}},
+    {"@type":"WebPage","@id":"https://torquecodes.com/codes/p0442.html#webpage","url":"https://torquecodes.com/codes/p0442.html","name":"P0442 EVAP Small Leak: Causes, Tests & Fixes | TorqueCode","isPartOf":{"@id":"https://torquecodes.com/#website"},"publisher":{"@id":"https://torquecodes.com/#organization"}},
+    {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://torquecodes.com/"},{"@type":"ListItem","position":2,"name":"Code library","item":"https://torquecodes.com/codes.html"},{"@type":"ListItem","position":3,"name":"P0442 EVAP small leak","item":"https://torquecodes.com/codes/p0442.html"}]},
+    {"@type":"Article","@id":"https://torquecodes.com/codes/p0442.html#article","headline":"P0442: evaporative emission system small leak detected","description":"What P0442 means, how the EVAP monitor runs, the causes in test order, and how to smoke-test the system without damaging it.","datePublished":"2026-12-13","dateModified":"2026-12-13","author":{"@id":"https://torquecodes.com/#organization"},"publisher":{"@id":"https://torquecodes.com/#organization"},"mainEntityOfPage":{"@id":"https://torquecodes.com/codes/p0442.html#webpage"},"about":{"@type":"Thing","name":"OBD-II diagnostic trouble code P0442"}},
+    {"@type":"FAQPage","@id":"https://torquecodes.com/codes/p0442.html#faq","mainEntity":[
+      {"@type":"Question","name":"What does P0442 mean?","acceptedAnswer":{"@type":"Answer","text":"P0442 means the evaporative emission system is losing fuel vapour through a small leak, typically around the size of a pinhole. The system stores petrol vapour from the tank and burns it through the engine instead of releasing it. The computer pressurises or evacuates the system and watches how well it holds, and sets P0442 when the leak is small but real."}},
+      {"@type":"Question","name":"Is P0442 just a bad gas cap?","acceptedAnswer":{"@type":"Answer","text":"Often, but not always. A dried or dirty cap seal and a loose cap are common causes, which is why the cap is the first thing to check. A cap that seats badly because the filler neck is damaged will keep setting the code even after replacement, so inspect the sealing surface as well as the cap."}},
+      {"@type":"Question","name":"Can I drive with P0442?","acceptedAnswer":{"@type":"Answer","text":"Yes. P0442 does not affect how the engine runs or how the car brakes or steers. It is an emissions and fuel-vapour fault, not a safety fault. Drive normally while you find the leak, but do not ignore a strong fuel smell, and fix it before an emissions test."}},
+      {"@type":"Question","name":"Does P0442 affect fuel economy or performance?","acceptedAnswer":{"@type":"Answer","text":"Almost never. The leak is in the vapour system, not the fuel delivery system, so the engine does not run lean or rich because of it. If the car has poor economy or a rough idle, that is a separate fault, and you should read every code and check fuel trims rather than blame P0442."}},
+      {"@type":"Question","name":"How do I find a small EVAP leak?","acceptedAnswer":{"@type":"Answer","text":"A smoke test is the reliable method. Low-pressure smoke is fed into the system and you watch for it escaping at the cap, hoses, valves, canister or filler neck. Check the cap and visible hoses first, then smoke-test if the leak is not obvious. A scan tool that can command the purge and vent valves helps you test each part."}},
+      {"@type":"Question","name":"Why does P0442 come back after I clear it?","acceptedAnswer":{"@type":"Answer","text":"Because clearing the code does not fix the leak. The code returns once the EVAP monitor runs again, which can take several days or a specific drive cycle. It may also seem to come back only after refuelling, because the fuel level and tank pressure conditions that let the monitor run change when you fill up."}},
+      {"@type":"Question","name":"What is the difference between P0442, P0455 and P0456?","acceptedAnswer":{"@type":"Answer","text":"They describe different leak sizes. P0455 is a large leak, often a missing or badly loose cap. P0442 is a small leak, around a pinhole. P0456 is a very small leak, the hardest to find. The smaller the leak, the more a smoke test earns its place over guesswork."}},
+      {"@type":"Question","name":"How much does it cost to fix P0442?","acceptedAnswer":{"@type":"Answer","text":"A fuel cap or a short section of hose is inexpensive. A purge valve, vent valve or canister moves up a tier, and a leaking tank or filler neck is the expensive end. Our code library gives a rough planning range of $20 to $450 for parts and labour. Find the leak before buying parts."}}
+    ]}
+  ]}
+  </script>
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem("tc-theme");
+        if (raw) {
+          var theme = JSON.parse(raw);
+          if (theme === "light" || theme === "dark") document.documentElement.setAttribute("data-theme", theme);
+        }
+      } catch (e) { /* default dark */ }
+    })();
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W3267GGH"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 18a8 8 0 1 1 16 0"/><path d="m12 14 4-4"/><circle cx="12" cy="14" r="1" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">Torque<span class="accent">Code</span><small>Diagnostics &amp; efficiency</small></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link is-active" href="/codes.html">Code library</a>
+        <a class="nav-link" href="/tips.html">Fuel-saving tips</a>
+        <a class="nav-link" href="/gear.html">Recommended gear</a>
+        <a class="nav-link nav-guides" href="/digital-products.html"><span class="nav-guides-long">Digital guides</span><span class="nav-guides-short">Guides</span></a>
+        <a class="nav-link" href="/about.html">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="units-btn" data-units-toggle type="button" aria-label="mi · gal Switch to kilometres and litres" title="Switch to kilometres and litres">
+          <span data-units-label>mi · gal</span>
+        </button>
+        <button class="icon-btn theme-toggle" data-theme-toggle type="button" aria-label="Switch to light theme" title="Switch theme">
+          <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+          <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" data-menu-toggle type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="worldwide-bar">Helpful for DIY mechanics and workshops worldwide</div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a><span class="sep">/</span><a href="/codes.html">Code library</a><span class="sep">/</span><span>P0442</span>
+        </nav>
+        <span class="eyebrow">P0442 · Emissions &amp; EVAP</span>
+        <h1 class="page-title">P0442: EVAP small leak detected.</h1>
+        <p class="page-sub">Petrol vapour is escaping somewhere in the evaporative system through a hole the size of a pinhole. The engine runs normally, which is exactly why this code gets ignored — and why people keep buying gas caps that were never the problem.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="facts" style="margin-bottom:28px;">
+          <div class="fact">
+            <div class="fact-label">Code</div>
+            <h4>P0442</h4>
+            <p>EVAP system small leak detected</p>
+          </div>
+          <div class="fact">
+            <div class="fact-label">System</div>
+            <h4>Powertrain</h4>
+            <p>Emissions, fuel vapour and EVAP monitoring</p>
+          </div>
+          <div class="fact">
+            <div class="fact-label">Severity</div>
+            <h4>Low</h4>
+            <p>Driveable and rarely affects performance</p>
+          </div>
+          <div class="fact">
+            <div class="fact-label">DIY difficulty</div>
+            <h4>Easy</h4>
+            <p>Cap and hose checks first; a smoke test finds the rest</p>
+          </div>
+        </div>
+
+        <div class="legal-stack">
+          <article class="legal-block">
+            <h2>What P0442 actually means</h2>
+            <p>Petrol evaporates. A sealed fuel system would slowly build pressure and vent vapour into the air, so every modern car has an <strong>evaporative emission control system</strong> — the EVAP system. It traps fuel vapour in a charcoal canister and lets the engine draw it back in and burn it when conditions allow, instead of releasing it to the atmosphere.</p>
+            <p>The computer checks that the system is sealed by closing the vent valve and either pulling a vacuum with the purge valve or letting the tank pressurise naturally, then watching the fuel tank pressure sensor. If the pressure decays faster than the model allows, there is a leak. The size of the decay decides the code: <strong>P0455</strong> for a large leak, <strong>P0442</strong> for a small one, and <strong>P0456</strong> for a very small one.</p>
+            <p>"Small" is doing a lot of work in that sentence. P0442 is typically set for a leak around 0.040 inch — a pinhole, not a missing hose. That is small enough to be invisible from underneath and large enough to fail an emissions test, which is why the diagnosis is about method rather than brute force.</p>
+            <div class="disclaimer">
+              <strong>As an Amazon Associate I earn from qualifying purchases.</strong> Some links on this page lead to Amazon. They cost you nothing extra and do not change the diagnosis below.
+            </div>
+          </article>
+
+          <article class="legal-block">
+            <h2>The gas cap question, answered honestly</h2>
+            <p>Most P0442 guides open with "replace the gas cap" and stop there. It is good advice as far as it goes — a dried, cracked or dirty cap seal is one of the most common causes, and it is the cheapest thing to try. But it is not a diagnosis, and treating it as one is how people end up on their third cap with the light still on.</p>
+            <p>Do three things before you buy anything:</p>
+            <ul class="check-list">
+              <li><strong>Look at the cap seal.</strong> A healthy rubber seal is soft and continuous. Cracks, flattening or grit embedded in the seal mean it cannot hold pressure.</li>
+              <li><strong>Look at the filler neck.</strong> Rust, a dented lip or a scratched sealing surface will leak past a brand-new cap. Run a finger around the seat; it should be smooth and round.</li>
+              <li><strong>Listen and smell.</strong> A cap that clicks but does not seal, or a fuel smell concentrated at the filler, points at the cap area rather than the tank or engine bay.</li>
+            </ul>
+            <p>If the cap and neck look right, stop replacing caps. The leak is somewhere else, and a smoke test will find it faster than another parts order.</p>
+          </article>
+
+          <article class="legal-block">
+            <h2>Signs you may notice alongside P0442</h2>
+            <ul class="check-list">
+              <li>A steady check engine light with no change in how the car drives</li>
+              <li>An intermittent fuel smell near the filler neck or the rear of the car</li>
+              <li>The code appearing or returning shortly after refuelling</li>
+              <li>A failed emissions or inspection test</li>
+              <li>No drivability symptoms at all, which is typical</li>
+              <li>P0455, P0456, P0440 or P0446 stored alongside it</li>
+              <li>A hiss or click from the rear of the car after switching off, as the system self-tests</li>
+            </ul>
+            <p>If the car has a strong, constant fuel smell, treat that as a separate and more urgent problem. A vapour leak is an emissions fault; liquid fuel leaking near a hot exhaust is a fire risk, and it needs attention immediately.</p>
+          </article>
+
+          <article class="legal-block">
+            <h2>Common causes, most likely first</h2>
+            <h3>1. The fuel cap or its sealing surface</h3>
+            <p>A perished seal, a cap left loose after refuelling, or a damaged filler neck lip. This is the first check because it is free and because it genuinely accounts for a large share of P0442 codes. Inspect both parts, not just the cap.</p>
+            <h3>2. A cracked or hardened EVAP hose</h3>
+            <p>The rubber lines that run from the tank to the canister and up to the purge valve live under the car, near heat and road spray. They harden, crack at bends and rub through where they pass through clips. A pinhole in one of these is a textbook P0442.</p>
+            <h3>3. A leaking purge valve or vent valve</h3>
+            <p>The purge valve should seal when closed and the vent valve should seal when commanded shut. A valve that weeps slightly can hold vacuum in one direction and leak in the other, which is why a static smoke test sometimes misses it. Commanding the valves with a scan tool while watching tank pressure is the way to catch it.</p>
+            <h3>4. The charcoal canister or its seals</h3>
+            <p>A cracked canister body, a deteriorated seal or a saturated canister from repeated overfilling can leak. Overfilling — topping off after the nozzle clicks — pushes liquid fuel into the canister and is a common self-inflicted cause.</p>
+            <h3>5. The filler neck or tank seal</h3>
+            <p>A rusted filler neck, a failed gasket at the tank, or a leaking fuel tank pressure sensor seal. These are less common and more expensive, and they are usually found by smoke escaping in an awkward place.</p>
+            <h3>6. A fuel tank pressure sensor that reads wrong</h3>
+            <p>Rare, but if the sensor's reference is biased the computer can conclude there is a leak when the system is sealed. Confirm the sensor reads sensibly before condemning mechanical parts.</p>
+          </article>
+
+          <article class="legal-block">
+            <h2>How the EVAP monitor makes its decision</h2>
+            <p>Understanding the test stops you chasing the wrong part.</p>
+            <p><strong>Conditions first.</strong> The monitor only runs when the fuel level is in a usable band — often between about a quarter and three-quarters of a tank — the engine is warm, and the car has been off long enough for a stable temperature. That is why P0442 can seem to appear only after a fill-up or only on some journeys: the monitor simply was not allowed to run before.</p>
+            <p><strong>Seal, then measure.</strong> The vent valve closes the system to atmosphere and the purge valve pulls a vacuum (or the tank is allowed to build pressure as fuel warms). The fuel tank pressure sensor then watches how quickly that vacuum or pressure bleeds away.</p>
+            <p><strong>Compare with the model.</strong> A leak larger than the threshold bleeds faster than the computer expects. The threshold is what separates P0455, P0442 and P0456. A very small leak may take several monitor runs to confirm, which is why P0456 is the most stubborn of the three.</p>
+            <p><strong>One caveat.</strong> The monitor is indirect. A vent valve that does not fully close can look like a leak because the system never seals. Always test the valves as well as the plumbing.</p>
+          </article>
+
+          <article class="legal-block">
+            <h2>Test before you replace anything</h2>
+            <ol class="fix-steps">
+              <li><strong>Read every code and the freeze frame.</strong> Note whether P0455, P0456, P0440 or P0446 appear with it, along with fuel level and ambient temperature. The company the code keeps narrows the search.</li>
+              <li><strong>Inspect the cap and filler neck.</strong> Check the seal, the lip and the seat. Clean grit from the seal, refit the cap until it clicks, and note whether the fuel smell is strongest there.</li>
+              <li><strong>Walk the EVAP lines.</strong> Follow the hoses from the tank to the canister and forward to the purge valve. Look for cracks at bends, rub marks at clips and disconnected or perished lines. A torch and a mirror get you further than a parts cannon.</li>
+              <li><strong>Check the canister and valves visually.</strong> Look for cracks, fuel staining and loose connectors. On many cars the canister sits behind a rear wheel arch liner, which is also where road debris damages it.</li>
+              <li><strong>Command the valves with a scan tool.</strong> If your tool can run an EVAP test or command the purge and vent valves, seal the system and watch tank pressure. A valve that will not hold is the fault.</li>
+              <li><strong>Smoke-test the system.</strong> Feed low-pressure smoke into the EVAP service port or the purge line and watch for it escaping. This is the step that turns a guess into an answer.</li>
+              <li><strong>Repair, then prove the seal.</strong> Replace the failed part, clear the code and run the EVAP monitor to completion. Confirm it passes and stays passed over several drive cycles before calling it fixed.</li>
+            </ol>
+            <p>If you do not have a scan tool that can command the EVAP system, the smoke test is still worth doing. But without valve control you may need to test the purge and vent valves physically, by applying vacuum or pressure and seeing whether they hold.</p>
+          </article>
+
+          <article class="legal-block">
+            <h2>Smoke testing without breaking something</h2>
+            <p>EVAP systems are designed to hold a small pressure, not workshop air-line pressure. This is the one place where enthusiasm damages parts.</p>
+            <ul class="check-list">
+              <li><strong>Use an EVAP-rated smoke machine</strong>, not a homemade pressure rig. These deliver smoke at a small fraction of a psi.</li>
+              <li><strong>Connect at the service port or the purge line</strong>, following the machine's instructions for your car. Do not force smoke into the tank through the filler neck.</li>
+              <li><strong>Cap the system where the instructions say.</strong> Some tests require the vent line or air cleaner inlet to be plugged so smoke does not simply escape through a designed opening.</li>
+              <li><strong>Give it time.</strong> A pinhole leak can take a minute or two to show. Watch the cap, filler neck, canister, hose ends and valve bodies.</li>
+              <li><strong>Work outdoors, away from sparks and flames.</strong> You are working with fuel vapour. No smoking, no grinding, no space heater.</li>
+              <li><strong>Do not over-pressurise to "find it faster".</strong> You will find it by cracking the canister or the tank, which turns a cheap fix into an expensive one.</li>
+            </ul>
+            <p>If smoke comes out at the cap, that is a result — but recheck the cap on a clean, undamaged neck before concluding the cap is at fault. Smoke will find the easiest path out, and a badly seated cap is an easy path.</p>
+          </article>
+
+          <article class="legal-block">
+            <h2>Why the code seems to come back</h2>
+            <p>Three things make P0442 look like it is haunting the car when the repair was fine.</p>
+            <p><strong>The monitor takes time to run.</strong> The EVAP monitor is often the last readiness monitor to complete, and it needs the right fuel level and a cold soak. Clearing the code and driving to work for two days may not have run it at all. An incomplete monitor does not mean the repair failed.</p>
+            <p><strong>Fuel level matters.</strong> If you repair the system with a full tank and rarely let it drop into the test band, the monitor may not run for a week. This is normal.</p>
+            <p><strong>The first "leak" was not the only one.</strong> A cracked hose and a tired cap can coexist. Fixing the obvious one can leave a smaller leak that only shows up once the bigger one is gone. Re-smoke if the code returns after a confirmed repair.</p>
+            <p>Keep a note of the date, the repair and the fuel level when the code returns. That pattern tells you whether the monitor is running or the leak is still there.</p>
+          </article>
+
+          <article class="legal-block">
+            <h2>Can you drive with P0442?</h2>
+            <p>Yes. P0442 is an emissions fault. It does not affect braking, steering, power or the engine's fuelling, so the car is safe to drive normally while you diagnose it.</p>
+            <p>Act sooner if you smell fuel strongly, see a wet patch under the tank or filler, or the light starts flashing. A strong constant fuel smell is not a vapour leak — it is a liquid leak or a serious vent fault, and it needs immediate attention away from heat and ignition sources.</p>
+            <p>If an emissions test is due, fix the leak first. A stored P0442 is normally a fail, and clearing it leaves the EVAP monitor incomplete, which also fails in most OBD-testing jurisdictions.</p>
+          </article>
+
+          <article class="legal-block">
+            <h2>What it usually costs</h2>
+            <p>A fuel cap or a metre of EVAP hose is the cheap end. A purge valve, vent valve or canister sits in the middle. A filler neck, tank seal or tank replacement is the expensive end, and it is also the least common outcome.</p>
+            <p>Our <a href="/codes.html#P0442">code library entry</a> gives a rough planning range of $20–$450 for parts and labour. Treat that as a planning range, not a quote. The smoke test that identifies the part is often the cheapest hour of the whole job.</p>
+          </article>
+
+          <article class="legal-block">
+            <h2>Tools that make this job easier</h2>
+            <p>A scan tool that can read EVAP live data and command the valves is the core diagnostic tool. An EVAP smoke machine turns a pinhole hunt into a two-minute job. A torch, a mirror and a set of hose picks cover the visual work, and a fuel cap tester is a cheap way to prove or clear the cap without guessing.</p>
+            <p class="gear-link"><a href="https://www.amazon.com/s?k=obd2+scan+tool+live+data&tag=torque47-20" target="_blank" rel="sponsored noopener noreferrer">See live-data scan tools on Amazon →</a></p>
+            <p class="gear-link"><a href="https://www.amazon.com/s?k=evap+smoke+machine+automotive&tag=torque47-20" target="_blank" rel="sponsored noopener noreferrer">See EVAP smoke machines on Amazon →</a></p>
+            <p class="gear-link"><a href="https://www.amazon.com/s?k=fuel+cap+tester+automotive&tag=torque47-20" target="_blank" rel="sponsored noopener noreferrer">See fuel cap testers on Amazon →</a></p>
+            <p class="gear-link"><a href="https://www.amazon.com/s?k=automotive+hose+pick+set&tag=torque47-20" target="_blank" rel="sponsored noopener noreferrer">See hose pick sets on Amazon →</a></p>
+            <p>The <a href="/scanner-buying-guide.html">scanner buying guide</a> explains which live-data and bi-directional features matter for EVAP work, and the <a href="/gear.html">gear page</a> covers the rest of the test kit.</p>
+          </article>
+
+          <article class="legal-block">
+            <h2>Common questions about P0442</h2>
+            <h3>What does P0442 mean?</h3>
+            <p>The EVAP system is losing fuel vapour through a small leak, typically around a pinhole. The computer seals the system, watches how fast pressure or vacuum bleeds away, and sets the code when the loss is small but real.</p>
+            <h3>Is P0442 just a bad gas cap?</h3>
+            <p>Often, but not always. Check the cap seal and the filler neck seat first. If both are sound, the leak is elsewhere and a smoke test will find it faster than another cap.</p>
+            <h3>Can I drive with P0442?</h3>
+            <p>Yes. It does not affect how the car drives. Fix it before an emissions test, and treat a strong constant fuel smell as a separate, urgent problem.</p>
+            <h3>Does P0442 affect fuel economy or performance?</h3>
+            <p>Almost never. The leak is in the vapour system, not fuel delivery. Poor economy or a rough idle points to a different fault.</p>
+            <h3>How do I find a small EVAP leak?</h3>
+            <p>Check the cap and visible hoses first, then smoke-test at low pressure. A scan tool that can command the purge and vent valves helps you test each part in turn.</p>
+            <h3>Why does P0442 come back after I clear it?</h3>
+            <p>Clearing does not fix the leak. The code returns when the EVAP monitor next runs, which can take days and depends on fuel level and a cold soak.</p>
+            <h3>What is the difference between P0442, P0455 and P0456?</h3>
+            <p>Leak size. P0455 is large, P0442 is small and P0456 is very small. Smaller leaks are harder to find, so the smoke test matters more.</p>
+            <h3>How much does it cost to fix P0442?</h3>
+            <p>From a cap or hose to a valve, canister or tank repair. Our code library gives a planning range of $20–$450. Identify the leak before buying parts.</p>
+          </article>
+
+          <article class="legal-block">
+            <h2>Related codes and next steps</h2>
+            <p>EVAP codes are a family. The combination tells you how big the leak is and where to start.</p>
+            <div class="related-links">
+              <a class="related-link" href="/codes.html#P0455">P0455 · EVAP large leak</a>
+              <a class="related-link" href="/codes.html#P0456">P0456 · EVAP very small leak</a>
+              <a class="related-link" href="/codes.html#P0440">P0440 · EVAP system</a>
+              <a class="related-link" href="/codes.html#P0446">P0446 · vent control circuit</a>
+              <a class="related-link" href="/codes.html#P0457">P0457 · fuel cap loose</a>
+            </div>
+            <p style="margin-top:16px;">If the car also runs lean or has a misfire, read the <a href="/codes/p0171.html">P0171 guide</a> or the <a href="/codes/p0300.html">P0300 misfire guide</a> — those are separate faults, not P0442. And if a fuel smell is strong and constant, stop driving and have the tank and lines inspected before anything else.</p>
+          </article>
+        </div>
+
+        <div class="disclaimer" style="max-width: 78ch; margin-top: 28px;">
+          <strong>Estimates and scope.</strong> Cost ranges are typical US independent-shop estimates for parts and labour and vary widely by vehicle, region and condition. This page is educational and is not a substitute for professional diagnosis. Fuel vapour is flammable; work outdoors, away from ignition sources, and never over-pressurise an EVAP system. See our <a href="/disclosure.html">Affiliate Disclosure</a>.
+        </div>
+        <p class="section-sub" style="margin-top:20px;">Last reviewed 13 December 2026 · <a href="/codes.html">All codes</a> · <a href="/scanner-buying-guide.html">Scanner buying guide</a> · <a href="/gear.html">Recommended gear</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 18a8 8 0 1 1 16 0"/><path d="m12 14 4-4"/><circle cx="12" cy="14" r="1" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="brand-name">Torque<span class="accent">Code</span><small>Diagnostics &amp; efficiency</small></span>
+          </a>
+          <p>Clear, practical OBD-II guidance and safe eco-driving advice. Built to help you ask better questions before you spend money.</p>
+          <div class="support-actions">
+            <a class="support-btn" href="https://www.patreon.com/torquecode/posts/torquecode-one-3-175774442" target="_blank" rel="noopener noreferrer" title="One-off $3 support - never required to use TorqueCode">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8z"/><path d="M17 9h1a3 3 0 0 1 0 6h-1"/><path d="M8 3v2M12 3v2"/></svg>
+              One-off $3
+            </a>
+            <a class="support-btn" href="https://www.patreon.com/join/torquecode" target="_blank" rel="noopener noreferrer" title="$3 per month - never required to use TorqueCode">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg>
+              Monthly $3
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Library</h3>
+          <ul>
+            <li><a href="/codes.html">All codes</a></li>
+            <li><a href="/codes/p0171.html">P0171 lean bank 1</a></li>
+            <li><a href="/codes/p0128.html">P0128 thermostat</a></li>
+            <li><a href="/codes/p0300.html">P0300 random misfire</a></li>
+            <li><a href="/codes/p0420.html">P0420 catalyst efficiency</a></li>
+            <li><a href="/codes/p0442.html">P0442 EVAP small leak</a></li>
+            <li><a href="/codes.html?system=P">Powertrain</a></li>
+            <li><a href="/codes.html?system=B">Body</a></li>
+            <li><a href="/codes.html?system=C">Chassis</a></li>
+            <li><a href="/codes.html?system=U">Network</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Learn</h3>
+          <ul>
+            <li><a href="/#anatomy">How to read a code</a></li>
+            <li><a href="/tips.html">Eco-driving tips</a></li>
+            <li><a href="/tips.html#calculator">Fuel savings calculator</a></li>
+            <li><a href="/for-workshops.html">For workshops</a></li>
+            <li><a href="/for-home-mechanics.html">For home mechanics</a></li>
+            <li><a href="/gear.html">Recommended gear</a></li>
+            <li><a href="/scanner-buying-guide.html">Scanner buying guide</a></li>
+            <li><a href="/code-reader-vs-scanner.html">Reader vs scan tool</a></li>
+            <li><a href="/multimeter-buying-guide.html">Multimeter guide</a></li>
+            <li><a href="/fuel-saving-devices.html">Fuel-saving devices</a></li>
+            <li><a href="/digital-products.html">Digital guides</a></li>
+            <li><a href="/codes.html?view=saved">Saved codes</a></li>
+            <li><a href="/about.html">About TorqueCode</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Legal &amp; disclosure</h3>
+          <ul>
+            <li><a href="/disclosure.html">Affiliate disclosure</a></li>
+            <li><a href="/privacy.html">Privacy policy</a></li>
+            <li><a href="/terms.html">Terms of use</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ul>
+          <p class="footer-note" style="margin-top:12px;">As an Amazon Associate I earn from qualifying purchases.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> TorqueCode</span>
+        <span>Built for wrenching, learning &amp; driving smarter</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+</body>
+</html>

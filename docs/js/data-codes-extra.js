@@ -147,7 +147,8 @@ window.OBD_CODES.push(
       'Drive a full readiness cycle to confirm the repair.'
     ],
     related: ["P0440", "P0455", "P0456", "P0446"],
-    tip: 'After a repair, the EVAP monitor may need several days or a specific drive cycle to run. Do not assume the code is back until readiness completes.'
+    tip: 'After a repair, the EVAP monitor may need several days or a specific drive cycle to run. Do not assume the code is back until readiness completes.',
+    guide: "codes/p0442.html"
   },
   {
     code: "P0455",
