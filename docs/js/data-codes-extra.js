@@ -38,7 +38,8 @@ window.OBD_CODES.push(
       'Replace the catalytic converter as the last step, using an OEM-quality unit that matches emissions standards.'
     ],
     related: ["P0430", "P0133", "P0171", "P0300"],
-    tip: 'A converter is a victim, not usually the culprit. If you install a new one without repairing the misfire or rich condition, it will fail again.'
+    tip: 'A converter is a victim, not usually the culprit. If you install a new one without repairing the misfire or rich condition, it will fail again.',
+    guide: "codes/p0420.html"
   },
   {
     code: "P0430",
