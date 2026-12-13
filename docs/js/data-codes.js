@@ -703,7 +703,8 @@ window.OBD_CODES = [
       'Run a compression test and cylinder leak-down if ignition and fuel check out.'
     ],
     related: ["P0301", "P0302", "P0303", "P0304", "P0171"],
-    tip: 'A flashing MIL means catalytic converter damage is happening right now. Pull over and tow it rather than driving home.'
+    tip: 'A flashing MIL means catalytic converter damage is happening right now. Pull over and tow it rather than driving home.',
+    guide: "codes/p0300.html"
   },
   {
     code: "P0301",
