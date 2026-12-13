@@ -342,7 +342,8 @@ window.OBD_CODES = [
       'Clear the code and confirm the engine reaches operating temperature in a normal drive cycle.'
     ],
     related: ["P0117", "P0118", "P0125", "P0507"],
-    tip: 'A thermostat is cheap insurance. Replace the gasket and use the specified coolant; mixing coolant types can cause long-term damage.'
+    tip: 'A thermostat is cheap insurance. Replace the gasket and use the specified coolant; mixing coolant types can cause long-term damage.',
+    guide: "codes/p0128.html"
   },
   {
     code: "P0133",
