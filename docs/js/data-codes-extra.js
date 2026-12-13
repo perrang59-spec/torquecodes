@@ -183,7 +183,8 @@ window.OBD_CODES.push(
       'Clear the code and verify the EVAP monitor completes.'
     ],
     related: ["P0440", "P0442", "P0456", "P0446"],
-    tip: 'If the code sets immediately after refueling, check the cap and the filler neck. If it sets at idle, suspect the purge valve.'
+    tip: 'If the code sets immediately after refueling, check the cap and the filler neck. If it sets at idle, suspect the purge valve.',
+    guide: "codes/p0455.html"
   },
   {
     code: "P0456",
