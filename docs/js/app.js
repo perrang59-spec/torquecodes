@@ -137,7 +137,7 @@
         return;
       }
       if (!results.length) {
-        panel.innerHTML = '<div class="suggest-empty">No matching code. Try a symptom like “misfire” or “EVAP”.</div>';
+        panel.innerHTML = '<div class="suggest-empty">No matching code. Try a symptom like "misfire" or "EVAP".</div>';
         open();
         return;
       }

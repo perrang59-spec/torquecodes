@@ -91,7 +91,7 @@
       : '<div class="empty-state" style="grid-column:1/-1;">' +
         '<div class="empty-icon">' + TC.icon("leaf") + '</div>' +
         '<h3>No tips in this category yet</h3>' +
-        '<p>Choose “All tips” to see the full checklist.</p>' +
+        '<p>Choose "All tips" to see the full checklist.</p>' +
         "</div>";
 
     if (window.location.hash.indexOf("#tip-") === 0) {

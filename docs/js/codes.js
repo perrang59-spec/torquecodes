@@ -171,12 +171,12 @@
       : '<div class="empty-state">' +
         '<div class="empty-icon">' + TC.icon("search") + '</div>' +
         '<h3>No codes match those filters</h3>' +
-        '<p>Try a shorter search term, a broader system, or clear the saved-only filter. You can also search a symptom like “misfire”, “lean” or “EVAP”.</p>' +
+        '<p>Try a shorter search term, a broader system, or clear the saved-only filter. You can also search a symptom like "misfire", "lean" or "EVAP".</p>' +
         '<button class="btn btn-primary btn-sm" type="button" data-clear-all>Clear all filters</button>' +
         '</div>';
 
     var summary = 'Showing <strong>' + filtered.length + '</strong> of ' + codes.length + " codes";
-    if (state.q) summary += ' for “<strong>' + TC.escapeHTML(state.q) + '</strong>”';
+    if (state.q) summary += ' for "<strong>' + TC.escapeHTML(state.q) + '</strong>"';
     if (state.system !== "all") summary += " · " + TC.escapeHTML(TC.systems[state.system]);
     if (state.severity !== "all") summary += " · " + TC.escapeHTML(TC.severityLabels[state.severity]) + " severity";
     if (selectedBrand) summary += " · " + TC.escapeHTML(selectedBrand.name) + " (general guide)";
